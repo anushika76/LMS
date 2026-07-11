@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">ATI LMS</string>
+
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full name</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="role">Role</string>
+    <string name="role_student">Student</string>
+    <string name="role_lecturer">Lecturer</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="have_account">Already have an account? Login</string>
+    <string name="send_reset">Send reset email</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_assignments">Assignments</string>
+    <string name="nav_management">Management</string>
+
+    <!-- Lecturer -->
+    <string name="edit_profile">Edit profile</string>
+    <string name="position">Position</string>
+    <string name="save">Save</string>
+    <string name="add_notice">Add Notice</string>
+    <string name="create_assignment">Create Assignment</string>
+    <string name="manage_assignments">Manage Assignments</string>
+    <string name="add_module">Add Module</string>
+    <string name="add_note">Add Note</string>
+    <string name="add_past_paper">Add Past Paper</string>
+    <string name="add_quiz">Add Quiz</string>
+    <string name="delete">Delete</string>
+    <string name="file_link">File link (URL)</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="due_date">Due date</string>
+
+    <string name="greeting">Hi, %1$s</string>
+    <string name="your_progress">Your progress</string>
+    <string name="notices">Notices</string>
+    <string name="recent_modules">Recently accessed modules</string>
+
+    <string name="search_assignments">Search assignments</string>
+    <string name="filter">Filter</string>
+    <string name="sort">Sort</string>
+    <string name="sort_newest">Newest</string>
+    <string name="sort_due">Due date</string>
+    <string name="status_open">Open</string>
+    <string name="status_overdue">Overdue</string>
+    <string name="download">Download</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ati_blue">#1565C0</color>
+    <color name="ati_blue_dark">#0D47A1</color>
+    <color name="ati_blue_light">#5E92F3</color>
+    <color name="ati_accent">#42A5F5</color>
+
+    <color name="gray_900">#212121</color>
+    <color name="gray_700">#616161</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_100">#F5F6FA</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="surface_light">#FFFFFF</color>
+    <color name="background_light">#F5F6FA</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="background_dark">#121212</color>
+</resources>

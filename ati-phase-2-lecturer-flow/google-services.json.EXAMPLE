@@ -1,0 +1,18 @@
+{
+  "_comment": "RENAME to google-services.json and place in app/. Replace placeholders with YOUR Firebase project config. The app will NOT build without a real app/google-services.json.",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "ati-lms-REPLACE",
+    "storage_bucket": "ati-lms-REPLACE.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:REPLACE",
+        "android_client_info": { "package_name": "com.ati.lms" }
+      },
+      "api_key": [ { "current_key": "REPLACE_WITH_YOUR_API_KEY" } ]
+    }
+  ],
+  "configuration_version": "1"
+}
